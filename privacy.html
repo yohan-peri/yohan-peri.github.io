@@ -61,6 +61,13 @@
 </table>
 <p>Android판은 대략적 위치 권한만 쓰며 인터넷 권한이 없습니다. 지역명은 기기의 위치 이름 찾기 기능(Android 지오코더, Google 제공)으로 얻으며, 이때 위치가 Google로 전송될 수 있습니다. 개발자는 이 정보를 받지 않습니다. 방위 맞춘 값과 언어 설정은 기기에만 저장되며 백업되지 않습니다.</p>
 
+<h2 id="kittypunch">키티펀치</h2>
+<table>
+<tr><th>정보</th><th>사용 목적</th><th>처리 방식</th></tr>
+<tr><td>카메라 (선택)</td><td>화면 앞 고양이의 움직임 감지, 사냥 순간 사진</td><td>영상은 기기 안에서만 쓰며 저장·전송하지 않습니다. 사냥 순간 사진은 앱 안 갤러리에만 보관되고, 이용자가 고른 사진만 사진 앱에 저장됩니다.</td></tr>
+<tr><td>사냥 기록·설정</td><td>홈 화면의 사냥 횟수, 놀이 설정</td><td>기기에만 저장합니다.</td></tr>
+</table>
+
 <h2>구매</h2>
 <p>앱 내 구매와 구독(Starlog 별빛 회원)은 Apple App Store가 처리합니다. Android판 Edge Ruler와 Starlog의 구매·구독은 Google Play가 처리합니다. 개발자는 결제 정보나 Apple·Google 계정 정보를 받지 않으며, 구매 여부는 Apple 또는 Google Play가 기기에 제공하는 정보로만 확인합니다. 무료 체험 시작일은 체험 기간 계산을 위해 기기에만 저장합니다.</p>
 
@@ -111,6 +118,11 @@
 <li><b>Location</b> is used while the app is open to calculate the sun's position. To show a place name on shared images, the location is sent to Apple's map service. We never receive it.</li>
 <li><b>Motion sensors and compass</b> are used on the device to find where the phone is pointing. A compass correction you set is stored on the device with the date and an approximate position.</li>
 <li>The Android version uses approximate location only and has no internet permission. The place name comes from the device's geocoder (provided by Google), which may send the location to Google. We never receive it. The compass correction and language setting stay on the device and are not backed up.</li>
+</ul>
+<h3 id="kittypunch-en">Kitty Punch</h3>
+<ul>
+<li><b>Camera</b> (optional) is used on the device to notice your cat moving and to take a photo at each catch. Video is never stored or sent. Catch photos stay in the app's gallery; only photos you choose are saved to Photos.</li>
+<li><b>Catch counts and settings</b> are stored only on the device.</li>
 </ul>
 <h3>Purchases</h3>
 <p>In-app purchases and subscriptions (Starlog Starlight membership) are handled by Apple; purchases and subscriptions in Edge Ruler and Starlog for Android are handled by Google Play. We do not receive payment, Apple Account or Google account information. The trial start date is stored only on your device.</p>
